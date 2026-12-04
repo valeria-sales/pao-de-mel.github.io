@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fazer Pedido — Padaria Pão de Mel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+
+<body>
+
+  <div class="topbar">
+    Fornadas quentinhas às 07h, 11h e 16h • Encomendas para retirada na loja ou delivery
+  </div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">🥐</span>
+        <div>
+          <strong>Padaria Pão de Mel</strong>
+          <span>ARTESANAL DESDE 2018</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="menuToggle" hidden>
+      <label for="menuToggle" id="menuBtn" aria-label="Abrir menu">☰</label>
+
+      <nav id="menu">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="historia.html">Nossa História</a>
+        <a href="contato.html">Contato</a>
+        <a href="login.html">Login</a>
+        <a class="nav-cta" href="pedido.html">Fazer Pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="wrap">
+        <span class="eyebrow">ENCOMENDA RÁPIDA</span>
+        <h1>Faça Seu Pedido</h1>
+        <p>Escolha seus itens favoritos e agende a retirada na fornada ou entrega em casa.</p>
+      </div>
+    </section>
+
+    <section class="wrap section two-col">
+      <div>
+        <span class="eyebrow">COMO FUNCIONA</span>
+        <h2>Fresquinho direto do forno para você</h2>
+        <p>Preencha os dados ao lado com o produto desejado, a quantidade e o melhor horário. Nossa equipe separa sua encomenda na fornada escolhida.</p>
+
+        <div class="info-box">
+          <strong>Horários das Fornadas &amp; Entrega</strong>
+          <ul>
+            <li>🥖 Manhã: 07h00</li>
+            <li>🥐 Almoço: 11h00</li>
+            <li>🍯 Tarde: 16h00</li>
+            <li>🚚 Taxa fixa de delivery local: R$ 5,00 (grátis acima de R$ 50)</li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="panel" action="#pedido-confirmado" method="get">
+        <h3>Detalhes da Encomenda</h3>
+
+        <div id="pedido-confirmado" class="alert-success">
+          ✅ Pedido registrado! Em instantes enviaremos a confirmação no seu WhatsApp.
+        </div>
+
+        <div class="form-row">
+          <label>
+            Seu nome
+            <input type="text" name="nome" required minlength="3" placeholder="Nome completo">
+          </label>
+          <label>
+            WhatsApp
+            <input type="tel" name="telefone" required placeholder="(84) 9 9999-9999">
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Produto principal
+            <select name="produto">
+              <option>Pão Francês Crocante (kg) — R$ 16,90</option>
+              <option>Pão de Mel Artesanal (un) — R$ 6,50</option>
+              <option>Croissant Folhado (un) — R$ 9,50</option>
+              <option>Pão Rústico de Levain (un) — R$ 22,00</option>
+              <option>Bolo de Cenoura c/ Brigadeiro — R$ 28,00</option>
+              <option>Sonho de Creme &amp; Baunilha — R$ 7,00</option>
+              <option>Empada de Frango Cremoso — R$ 8,00</option>
+            </select>
+          </label>
+
+          <label>
+            Quantidade
+            <input type="number" name="qtd" min="1" max="50" value="1" required>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>Como deseja receber?</legend>
+          <label class="inline">
+            <input type="radio" name="entrega" value="retirada" checked> Retirar na loja
+          </label>
+          <label class="inline">
+            <input type="radio" name="entrega" value="delivery"> Delivery
+          </label>
+        </fieldset>
+
+        <label>
+          Endereço (se for delivery) ou observações do pedido
+          <textarea name="obs" rows="3" placeholder="Ex: Rua, número, ponto de referência ou itens adicionais..."></textarea>
+        </label>
+
+        <button type="submit" class="btn">Confirmar Pedido</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <strong>🥐 Padaria Pão de Mel</strong>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="historia.html">História</a>
+        <a href="pedido.html">Pedido</a>
+        <a href="contato.html">Contato</a>
+        <a href="login.html">Login</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/5584999999999" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

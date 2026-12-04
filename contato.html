@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato — Padaria Pão de Mel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+
+<body>
+
+  <div class="topbar">
+    Fornadas quentinhas às 07h, 11h e 16h • Encomendas para retirada na loja ou delivery
+  </div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">🥐</span>
+        <div>
+          <strong>Padaria Pão de Mel</strong>
+          <span>ARTESANAL DESDE 2018</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="menuToggle" hidden>
+      <label for="menuToggle" id="menuBtn" aria-label="Abrir menu">☰</label>
+
+      <nav id="menu">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="historia.html">Nossa História</a>
+        <a class="active" href="contato.html">Contato</a>
+        <a href="login.html">Login</a>
+        <a class="nav-cta" href="pedido.html">Fazer Pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="wrap">
+        <span class="eyebrow">FALE CONOSCO</span>
+        <h1>Visite Nossa Loja ou Envie uma Mensagem</h1>
+        <p>Dúvidas sobre encomendas para eventos, cestas de café da manhã ou horários de fornada?</p>
+      </div>
+    </section>
+
+    <section class="wrap section two-col">
+      <div>
+        <span class="eyebrow">ONDE ESTAMOS</span>
+        <h2>Venha tomar um café fresquinho com a gente</h2>
+        <p>Estamos de portas abertas todos os dias com pães saindo do forno, bolos caseiros e cafés especiais.</p>
+
+        <div class="info-box">
+          <strong>Informações de Atendimento</strong>
+          <ul>
+            <li>📍 Rua das Padarias, 123 — Centro</li>
+            <li>📱 Tel / WhatsApp: (84) 9 9999-9999</li>
+            <li>✉️ contato@padariapaodemel.com.br</li>
+            <li>🕒 Seg a Sáb: 06h às 20h • Dom: 06h30 às 13h</li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="panel" action="#enviado" method="get">
+        <h3>Envie sua Mensagem</h3>
+
+        <div id="enviado" class="alert-success">
+          ✅ Mensagem enviada com sucesso! Responderemos em breve.
+        </div>
+
+        <label>
+          Seu nome
+          <input type="text" name="nome" required minlength="3" placeholder="Nome completo">
+        </label>
+
+        <div class="form-row">
+          <label>
+            E-mail
+            <input type="email" name="email" required placeholder="seu@email.com">
+          </label>
+          <label>
+            WhatsApp
+            <input type="tel" name="telefone" placeholder="(84) 9 9999-9999">
+          </label>
+        </div>
+
+        <label>
+          Assunto
+          <select name="assunto">
+            <option>Dúvida sobre produtos</option>
+            <option>Encomenda para festa / evento</option>
+            <option>Elogios ou sugestões</option>
+          </select>
+        </label>
+
+        <label>
+          Mensagem
+          <textarea name="mensagem" rows="4" required placeholder="Como podemos ajudar?"></textarea>
+        </label>
+
+        <button type="submit" class="btn">Enviar Mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <strong>🥐 Padaria Pão de Mel</strong>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="historia.html">História</a>
+        <a href="pedido.html">Pedido</a>
+        <a href="contato.html">Contato</a>
+        <a href="login.html">Login</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/5584999999999" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
