@@ -476,10 +476,10 @@ footer {
   transform: translateY(-2px);
 }
 .footer-credit {
-  margin: 12px 0 0;
+  margin: 14px 0 0;
   text-align: center;
   font-size: 0.875rem;
-  opacity: 0.75;
+  color: var(--muted);
 }
 
 /* Responsividade */
