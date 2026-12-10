@@ -81,13 +81,15 @@ header {
 .logo-mark {
   width: 68px;
   height: 68px;
+  overflow: hidden;
+  border-radius: 14px;
 }
 
 .logo-mark img {
-  width: 68px;
-  height: 68px;
-  object-fit: cover; 
-  border-radius: 14px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.45);
 }
 
 .logo strong {
